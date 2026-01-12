@@ -1,0 +1,335 @@
+:root {
+  --accent: #346c92;
+  --accent-dark: #2a5475;
+  --bg-light: #f7f9fb;
+  --bg-warm: #fff6ec;
+  --bg-white: #ffffff;
+  --text-dark: #222;
+  --text-soft: #666;
+  --radius: 12px;
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --transition: all 0.25s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 960px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* HERO SECTION */
+
+.hero-image {
+  background: url('assets/img/hero-gastro.jpg') center center/cover no-repeat;
+  height: 90vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.55);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-image .container {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.hero-image h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.4rem;
+  font-weight: 300;
+}
+
+.claim {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+.cta-button {
+  display: inline-block;
+  margin-top: 2rem;
+  background: var(--accent);
+  color: white;
+  padding: 14px 28px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: var(--transition);
+}
+.cta-button:hover {
+  background: var(--accent-dark);
+}
+
+/* SECTION SPLIT */
+
+.section-split {
+  background: var(--bg-white);
+}
+.split-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+}
+.split-image {
+  flex: 1 1 45%;
+}
+.split-image img {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.split-text {
+  flex: 1 1 45%;
+}
+
+/* FEATURE GRID */
+
+.features-grid {
+  background: var(--bg-light);
+}
+.feature-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+.feature-cards .card {
+  background: white;
+  flex: 1 1 28%;
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.feature-cards .card img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+.feature-cards .card h3 {
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+/* SECTION LIGHT */
+
+.section-light {
+  background: var(--bg-white);
+}
+
+/* SECTION WIR ZWEI */
+
+.section-warm {
+  background: var(--bg-warm);
+  text-align: center;
+}
+.section-warm .lead {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+  color: var(--text-soft);
+}
+
+/* CONTACT FORM */
+
+.section-contact {
+  background: var(--bg-white);
+}
+form label {
+  display: block;
+  margin-top: 20px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: var(--radius);
+  font-size: 1rem;
+}
+button {
+  margin-top: 20px;
+  background: var(--accent);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+button:hover {
+  background: var(--accent-dark);
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--bg-white);
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+footer .small-note {
+  margin-top: 8px;
+  font-size: 0.8rem;
+}
+footer .footer-love {
+  margin-top: 12px;
+  font-style: italic;
+  color: #aaa;
+}
+
+.main-header {
+  background: white;
+  border-bottom: 2px solid var(--accent);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.logo strong {
+  font-size: 1.2rem;
+  color: var(--text-dark);
+}
+
+.logo .claim {
+  color: var(--text-soft);
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  padding: 0;
+  margin: 0;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: bold;
+  transition: var(--transition);
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+  color: var(--accent-dark);
+}
+
+/* Responsive Breakpoint */
+
+@media (max-width: 768px) {
+  .header-flex {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 12px;
+    margin-top: 12px;
+  }
+}
+
+.section-mia {
+  background: #fef9f4;
+  color: #222;
+  padding: 80px 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.mia-quote {
+  max-width: 760px;
+  margin: auto;
+  text-align: center;
+}
+
+.mia-quote .intro {
+  font-size: 1.1rem;
+  color: var(--accent);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.mia-quote h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #000;
+}
+
+.mia-quote .text {
+  font-size: 1.1rem;
+  margin-bottom: 1.2rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+.mia-quote .signatur {
+  margin-top: 2rem;
+  font-style: italic;
+  color: #999;
+  font-size: 0.95rem;
+}

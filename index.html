@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>GastroRadar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-N8TRHXYX3N"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-N8TRHXYX3N');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets-landing/style.css">
+</head>
+<body>
+
+  <main class="landing">
+
+    <header class="landing-header">
+      <img src="img-landing/Gastroradar-LOGO-weiss.png" alt="GastroRadar" class="logo">
+      <p class="claim">
+        Wissen, was <strong>in deiner Stadt</strong> los ist.
+      </p>
+    </header>
+
+    <section class="city-grid">
+
+      <!-- Leipzig (aktiv) -->
+      <a href="/leipzig/" class="city-card active">
+        <span class="city-badge">Verfügbar</span>
+
+        <img src="img-landing/leipzig.jpg" alt="Leipzig">
+        <span class="city-name">Leipzig</span>
+      </a>
+
+      <!-- Halle -->
+      <div class="city-card disabled">
+        <img src="img-landing/halle.jpg" alt="Kiel">
+        <span class="city-name">Halle</span>
+        <span class="city-status">Coming soon</span>
+      </div>
+
+      <!-- Dresden -->
+      <div class="city-card disabled">
+        <img src="img-landing/dresden.webp" alt="Dresden">
+        <span class="city-name">Dresden</span>
+        <span class="city-status">Coming soon</span>
+      </div>
+
+      <!-- Magdeburg -->
+      <a href="/magdeburg/" class="city-card active">
+        <span class="city-badge">Verfügbar</span>
+
+        <img src="img-landing/magdeburg.jpg" alt="Leipzig">
+        <span class="city-name">Magdeburg</span>
+      </a>
+
+      <!-- Erfurt -->
+      <div class="city-card disabled">
+        <img src="img-landing/erfurt.webp" alt="Kiel">
+        <span class="city-name">Erfurt</span>
+        <span class="city-status">Coming soon</span>
+      </div>
+   
+      <!-- Stadt -->
+      <div class="city-card disabled">
+        <img src="img-landing/kiel.webp" alt="Kiel">
+        <span class="city-name">Kiel</span>
+        <span class="city-status">Coming soon</span>
+      </div>      
+
+    </section>
+
+    <footer class="app-footer">
+      <a href="/impressum.html">Impressum</a>
+      <span class="footer-sep">·</span>
+
+      <span class="footer-love">
+        Built with ❤️ aus Leipzig
+      </span>
+
+      <!-- <span class="footer-sep">·</span> -->
+      <!-- <a href="/datenschutz.html">Datenschutz</a> -->
+    </footer>
+
+    <div class="footer-contact">
+      Kontakt:  
+      <a href="mailto:city@gastroradar.info">city@gastroradar.info</a>
+    </div>    
+
+  </main>
+
+</body>
+</html>
